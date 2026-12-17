@@ -1,0 +1,51 @@
+proizvod_id,naziv,kategorija,proizvodjac,cijena,stanje
+1,Filter ulja,Filteri,Mahle,8.93,40
+2,Filter ulja,Filteri,MANN,17.06,22
+3,Filter vazduha,Filteri,Mahle,33.04,74
+4,Filter vazduha,Filteri,MANN,11.22,59
+5,Filter goriva,Filteri,MANN,11.47,34
+6,Filter goriva,Filteri,Mahle,26.70,8
+7,Filter kabine,Filteri,Mahle,34.49,94
+8,Filter kabine,Filteri,MANN,28.16,33
+9,Filter automatskog mjenjaca,Filteri,Bosch,37.95,5
+10,Filter automatskog mjenjaca,Filteri,Mahle,36.08,25
+11,Kocione plocice prednje,Kocioni sistem,TRW,50.73,24
+12,Kocione plocice prednje,Kocioni sistem,Brembo,37.61,48
+13,Kocione plocice zadnje,Kocioni sistem,ATE,54.89,50
+14,Kocione plocice zadnje,Kocioni sistem,TRW,103.99,82
+15,Kocioni disk prednji,Kocioni sistem,Brembo,91.62,73
+16,Kocioni disk prednji,Kocioni sistem,ATE,28.11,53
+17,Kocioni disk zadnji,Kocioni sistem,ATE,102.09,84
+18,Kocioni disk zadnji,Kocioni sistem,Brembo,107.97,51
+19,Kociona tecnost,Kocioni sistem,TRW,88.98,10
+20,Kociona tecnost,Kocioni sistem,ATE,84.43,42
+21,Motorno ulje 5W-30,Ulja,Castrol,58.32,53
+22,Motorno ulje 5W-30,Ulja,Shell,28.90,86
+23,Motorno ulje 5W-40,Ulja,Mobil,33.51,31
+24,Motorno ulje 5W-40,Ulja,Castrol,48.51,94
+25,Motorno ulje 0W-20,Ulja,Shell,45.46,26
+26,Motorno ulje 0W-20,Ulja,Castrol,41.71,36
+27,Ulje mjenjaca,Ulja,Castrol,33.97,86
+28,Ulje mjenjaca,Ulja,Mobil,49.41,33
+29,Motorno ulje 10W-40,Ulja,Shell,57.14,12
+30,Motorno ulje 10W-40,Ulja,Mobil,26.45,9
+31,Akumulator 60Ah,Elektrika,Varta,46.02,32
+32,Akumulator 60Ah,Elektrika,NGK,137.67,77
+33,Akumulator 74Ah,Elektrika,NGK,38.19,68
+34,Akumulator 74Ah,Elektrika,Varta,64.18,87
+35,Sijalica H7,Elektrika,Varta,45.61,36
+36,Sijalica H7,Elektrika,Bosch,113.79,73
+37,Sijalica H4,Elektrika,Varta,135.49,56
+38,Sijalica H4,Elektrika,NGK,59.40,22
+39,Svjecica,Elektrika,NGK,20.91,11
+40,Svjecica,Elektrika,Varta,130.28,24
+41,Amortizer prednji,Ovjes,Monroe,90.25,59
+42,Amortizer prednji,Ovjes,Sachs,71.66,54
+43,Amortizer zadnji,Ovjes,TRW,65.27,75
+44,Amortizer zadnji,Ovjes,Monroe,96.77,6
+45,Kugla,Ovjes,Monroe,79.76,73
+46,Kugla,Ovjes,Sachs,86.33,87
+47,Spona,Ovjes,TRW,42.88,25
+48,Spona,Ovjes,Sachs,58.10,97
+49,Stabilizator,Ovjes,Monroe,107.33,27
+50,Stabilizator,Ovjes,TRW,63.23,18
